@@ -1,1 +1,0 @@
-//No readable schema definitions were found in the source database
