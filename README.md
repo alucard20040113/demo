@@ -1,9 +1,4 @@
-﻿# 已完整恢复的 Transformer KG GraphRAG Demo 部署文档（乱码已全部转码修正）
-同时说明：你提供的5个本地URL（`http://127.0.0.1:17474`/`8080`/`15173`等）均为**项目启动后才能访问的本地服务地址**，当前因项目未运行所以显示"URL拼写可能存在错误"，按以下步骤启动项目后即可正常访问。
-
----
-
-# Transformer KG GraphRAG Demo
+﻿# Transformer KG GraphRAG Demo
 本项目是答辩演示版项目，包含：
 - `frontend/`
   - Vue 3 + Vite + Element Plus + ECharts
