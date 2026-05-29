@@ -78,35 +78,9 @@ spring:
 
 ---
 
-## 3. 一键启动方式
-最省事的方式是直接使用 `demo/` 目录里的脚本。
-### 方式 A：双击启动
-直接双击：
-```text
-start-demo.cmd
-```
-
-### 方式 B：PowerShell 启动
-在 [demo](D:/AI-Java/lunwen/demo) 目录执行：
-```powershell
-.\start-demo.ps1
-```
-
-### 停止项目
-在 [demo](D:/AI-Java/lunwen/demo) 目录执行：
-```powershell
-.\stop-demo.ps1
-```
-
-这个脚本会停止当前项目占用的：
-- `8080`
-- `15173`
-
----
-
-## 4. 手动启动方式
+## 3. 手动启动方式
 如果你不想用脚本，也可以分别手动启动前后端。
-### 4.1 启动后端
+### 3.1 启动后端
 在一个终端里执行：
 ```powershell
 cd D:\AI-Java\lunwen\demo\backend
@@ -123,7 +97,7 @@ java -jar target\graphrag-backend-0.0.1-SNAPSHOT.jar
 后端启动成功后访问：
 - 后端首页：[http://127.0.0.1:8080/](http://127.0.0.1:8080/)
 
-### 4.2 启动前端
+### 3.2 启动前端
 在另一个终端里执行：
 ```powershell
 cd D:\AI-Java\lunwen\demo\frontend
@@ -136,14 +110,14 @@ npm run dev
 
 ---
 
-## 5. 默认访问地址
+## 4. 默认访问地址
 - 前端：`http://127.0.0.1:15173`
 - 登录页：`http://127.0.0.1:15173/login`
 - 后端：`http://127.0.0.1:8080`
 
 ---
 
-## 6. 默认账号
+## 5. 默认账号
 后端启动时会自动插入基础账号。
 ### 管理员
 - 用户名：`admin`
@@ -159,7 +133,7 @@ npm run dev
 
 ---
 
-## 7. 启动顺序建议
+## 6. 启动顺序建议
 建议按这个顺序来：
 1. 先启动 MySQL
 2. 再启动 Docker 版 Neo4j
