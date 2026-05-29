@@ -28,6 +28,13 @@ buildNumber.properties
 .mvn/timing.properties
 .mvn/wrapper/maven-wrapper.jar
 
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
 # IDE
 .idea/
 *.iml
@@ -45,3 +52,6 @@ Thumbs.db
 # Java specific
 *.java~
 *.xml~
+
+# Neo4j
+neo4j-migration/
